@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|c:\\users\\omare\\source\\repos\\contactbookapi\\contactbookapi\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|solutionrelative:contactbookapi\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|c:\\users\\omare\\source\\repos\\contactbookapi\\contactbookapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|solutionrelative:contactbookapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|c:\\users\\omare\\source\\repos\\contactbookapi\\contactbookapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|solutionrelative:contactbookapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Migrations\\20260221135733_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ContactBookApi\\Migrations\\20260221135733_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|c:\\users\\omare\\source\\repos\\contactbookapi\\contactbookapi\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|solutionrelative:contactbookapi\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|c:\\users\\omare\\source\\repos\\contactbookapi\\contactbookapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFE800C-E0AA-4DF9-A1D3-18D3006859BC}|ContactBookApi\\ContactBookApi.csproj|solutionrelative:contactbookapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "ContactBookApi\\Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "ContactBookApi\\Controllers\\ContactsController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T13:59:14.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260221135733_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Migrations\\20260221135733_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ContactBookApi\\Migrations\\20260221135733_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Migrations\\20260221135733_InitialCreate.cs",
+              "RelativeToolTip": "ContactBookApi\\Migrations\\20260221135733_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T13:57:33.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Program.cs",
+              "RelativeDocumentMoniker": "ContactBookApi\\Program.cs",
+              "ToolTip": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Program.cs",
+              "RelativeToolTip": "ContactBookApi\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T13:54:20.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\appsettings.json",
+              "RelativeDocumentMoniker": "ContactBookApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\appsettings.json",
+              "RelativeToolTip": "ContactBookApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-21T13:53:57.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ContactBookApi\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ContactBookApi\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T13:52:46.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "ContactBookApi\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\omare\\source\\repos\\ContactBookApi\\ContactBookApi\\Models\\Contact.cs",
+              "RelativeToolTip": "ContactBookApi\\Models\\Contact.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T13:50:35.283Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
